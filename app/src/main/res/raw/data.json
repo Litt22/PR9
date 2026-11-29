@@ -1,0 +1,14 @@
+{
+  "flights": [
+    {"id": 1, "code": "SU1234", "price": 12400, "direct": true,
+      "route": {"from": "Москва", "to": "Сочи"},
+      "services": ["багаж", "питание"]},
+    {"id": 2, "code": "LH890", "price": 18900, "direct": false,
+      "route": {"from": "Франкфурт", "to": "Москва"},
+      "services": ["багаж"]},
+    {"id": 3, "code": "KL456", "price": 9800, "direct": true,
+      "route": {"from": "Амстердам", "to": "Лондон"},
+      "services": ["питание", "Wi-Fi"]}
+  ],
+  "total": 3
+}
